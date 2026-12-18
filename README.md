@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://wquezzpcjtd.seravox.icu/)** |
+| **Direct link** | **[Link](https://vqotptymaod.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://wquezzpcjtd.seravox.icu/)** in your browser
+1. Open **[Link](https://vqotptymaod.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# PlanSwift Pro on Windows — setup & troubleshooting
-
-**PlanSwift-PC-Setup-Guide**
-
-Notes for users who need PlanSwift Pro running on Windows — especially when planswift setup fails, updates break, or the app won't start.
-
----
 
 ## Get PlanSwift Pro on Windows
 
